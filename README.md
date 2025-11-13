@@ -1,16 +1,37 @@
-# React + Vite
+📦 React Router Practice Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple project I built to learn React Router concepts.
+In this project, I practiced:
 
-Currently, two official plugins are available:
+Creating routes using createBrowserRouter
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Using RouterProvider
 
-## React Compiler
+Creating a layout with Outlet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Adding dynamic routes (/users/:id)
 
-## Expanding the ESLint configuration
+Reading URL params with useParams
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Making API calls inside loader to optimize performance
+
+Displaying loader data using useLoaderData
+
+📸 What I Built (All Pages)
+
+🏠 Home Page
+ℹ️ About Page
+📞 Contact Page
+🐙 GitHub Page
+🧩 Dynamic User Page (/users/:id)
+🧭 Header Component
+📄 Footer Component
+
+🛠 Technologies Used
+
+React
+React Router DOM
+JavaScript (ES6)
+Fetch API
+
+✅ Add a live demo link https://router-project-eight.vercel.app/
